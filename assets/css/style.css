@@ -10,24 +10,44 @@
 
 /*===sidebar===*/
 
+ body {
+    overflow-x: hidden;
+}
+
+.row {
+    min-height: 100vh;
+}
+
 .dashboard-kanban--sidebar {
     background: var(--color-bg-sidebar);
-    color:var(--color-texto);
+    min-height: 100vh;
+}
+
+.nav-link {
+    --bs-nav-link-color: var(--color-texto);
 }
 
 .dashboard-sidebar--logo {
     color: var(--cor-terciaria);
 }
 
-.sidebar-logo--icon {
-    width: 1.5rem;
-    background: var(--cor-principal);
+.dashboard-button--showMenu {
+    border: 1px solid;
+    border-color: var(--color-borda-white);
+    border-radius: 10px;
 }
 
 /*===header===*/
 
 .dashboard-kanban--content {
     background: var(--color-bg-content);
+}
+
+.btn-busca {
+    color: var(--cor-terciaria);
+    background: var(--cor-principal);
+    border: 1px solid transparent;
+    border-radius: 10px;
 }
 
 

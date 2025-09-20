@@ -12,18 +12,38 @@
 <body>
     <div class="row">
         <div class="col-2 p-0">
-            <div class="container-fluid dashboard-kanban--sidebar">
-                <h1 class="dashboard-sidebar--logo">Box</h1>
-                <i class="fa-light fa-box sidebar-logo--icon"></i>
+            <div class="container-fluid dashboard-kanban--sidebar h-100 p-0">
+                <div class="d-flex justify-content-center align-items-center py-3">
+                    <h1 class="dashboard-sidebar--logo">Box</h1>
+                </div>
+                <nav class="navbar navbar-expand-lg flex-column align-items-center p-0">
+                    <div class="container-fluid flex-column align-items-center p-0">
+                        <ul class="navbar-nav flex-column h-100">
+                            <li class="nav-item py-3">
+                                <a class="nav-link dashboard-sidebar--link" href="#">Home</a>
+                            </li>
+                            <li class="nav-item py-3">
+                                <a class="nav-link dashboard-sidebar--link "href="#">Tasks</a>
+                            </li>
+                            <li class="nav-item py-3">
+                                <a class="nav-link dashboard-sidebar--link" href="#">Relatórios</a>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
             </div>
         </div>
         <div class="col-10 p-0">
             <div class="container-fluid dashboard-kanban--content">
-                <div class="dashboard-kanban--header">conteudo</div>
+                <div class="dashboard-kanban--header py-3">
+                    <form class="d-flex py-2 px-2 w-25 justify-content-end" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                    </form>
+                </div>
                 <div class="dashboard-kanban--body">conteudo</div>
             </div>
         </div>
     </div>
-    
 </body>
+
 </html>

@@ -1,6 +1,16 @@
 :root{
 
+    --cor-principal: #8c4f66;
+    --cor-terciaria: #ffffff;
+
     --color-bg-sidebar: #181819;
     --color-bg-content: #28282a;
     --color-texto: #95989f;
+
+    --color-borda-white: var(--cor-terciaria);
+
+    --bs-nav-link-color: var(--color-texto);
+    --bs-navbar-active-color: var(--color-terciaria);
+
+    --btn-busca: var(--cor-principal);
 }
